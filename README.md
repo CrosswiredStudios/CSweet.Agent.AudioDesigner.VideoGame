@@ -1,13 +1,13 @@
 # Video Game Audio Designer
 
-[Version 3.2.1](releases/3.2.1.md) uses Agent SDK 5.66.0 to retry transient lease renewal failures within the confirmed lease.
+[Version 3.2.2](releases/3.2.2.md) · Document assignments now use the supplied description, constraints, evidence and acceptance criteria. A concise response can use the requested layout without filling unrelated sections. Invalid drafts are distinguished from missing inputs and approval decisions.
 
 Owns audio direction, assets or briefs, implementation metadata, loudness, looping, and accessibility.
 
 ## Contract
 
 - Package ID: `com.csweet.video-game-audio-designer`
-- Version: `1.0.0`
+- Version: `3.2.2`
 - Provides: `work.execution.run`
 - Activation: manual
 - Requested platform/provider capabilities: none
@@ -29,7 +29,7 @@ Keep `csweet-plugin.json` at the repository root. Import a reviewed GitHub commi
 clone this repository as an immediate child of C-Sweet's configured local agent catalog. Review
 the exact manifest, grants, activation mode, and source before approving installation.
 
-Built with `CSweet.Agent.SDK` 3.65.0 and the bundled video-game extension source.
+Built with `CSweet.Agent.SDK` 5.68.0 and the bundled video-game extension source.
 
 
 ## Extension ownership and isolated builds
