@@ -10,7 +10,7 @@ public sealed class SpecialistAgent : VideoGameSpecialistAgentBase
     internal const int DefaultOutputTokens = 128_000;
     private const int MinimumOutputTokens = 1_000;
     public override string AgentId => "com.csweet.video-game-audio-designer";
-    public override string Version => "3.2.1";
+    public override string Version => "3.2.2";
     protected override AgentConfigurationBuilder Configure(AgentConfigurationBuilder builder) =>
         base.Configure(builder)
             .Number("maxContextWindowTokens", "Maximum context-window tokens", required: true,
@@ -37,5 +37,4 @@ public sealed class SpecialistAgent : VideoGameSpecialistAgentBase
     protected override string RoleKey => "audio-designer";
     protected override string ArtifactTypeKey => "video-game.audio-bible.v1";
     protected override string RolePrompt => CSweet.Agent.SDK.DeliveryInstructions.Overview + "\n" + "Own audio direction, SFX, music and VO assets or briefs, implementation metadata, loudness, looping, mixing, and audio accessibility. Record rights and generation provenance.";
-    protected override IReadOnlyList<string> RequiredSections => ["Audio Pillars", "SFX", "Music", "Voice", "Implementation Metadata", "Loudness and Mixing", "Accessibility", "Rights and Provenance"];
 }
