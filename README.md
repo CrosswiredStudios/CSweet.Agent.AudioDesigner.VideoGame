@@ -1,5 +1,7 @@
 # Video Game Audio Designer
 
+[Version 3.2.1](releases/3.2.1.md) uses Agent SDK 5.66.0 to retry transient lease renewal failures within the confirmed lease.
+
 Owns audio direction, assets or briefs, implementation metadata, loudness, looping, and accessibility.
 
 ## Contract
