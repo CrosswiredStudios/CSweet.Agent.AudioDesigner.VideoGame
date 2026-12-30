@@ -1,5 +1,7 @@
 # Video Game Audio Designer
 
+[Version 3.3.0](releases/3.3.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 [Version 3.2.2](releases/3.2.2.md) · Document assignments now use the supplied description, constraints, evidence and acceptance criteria. A concise response can use the requested layout without filling unrelated sections. Invalid drafts are distinguished from missing inputs and approval decisions.
 
 Owns audio direction, assets or briefs, implementation metadata, loudness, looping, and accessibility.
